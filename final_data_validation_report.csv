@@ -1,0 +1,9 @@
+Metric,Result
+Total Records,803
+Unique Dates,16
+Unique Songs,77
+Duplicate Song-Date Records,0
+Dates With Exactly 50 Records,15
+Dates With More Than 50 Records,1
+Records on 2023-10-27,53
+Unique Positions on 2023-10-27,50

@@ -1,0 +1,74 @@
+EXECUTIVE SUMMARY
+
+Comeback Momentum, Chart Re-Entry, and Fandom Intensity Analysis of South Korea Top 50 Spotify Playlist
+
+1. Project Overview
+
+This project focuses on analysing the comeback momentum, chart re-entry patterns, sustainability, and fandom intensity of songs appearing in South Korea’s Spotify Top 50 playlist.
+
+The project uses Python-based data analytics techniques to identify changes in song rankings, understand comeback behaviour, and explore content characteristics.
+
+2. Problem Statement
+
+Traditional music charts display daily song rankings but do not directly explain why songs disappear and return, how their rankings change, or how consistently they maintain chart positions.
+
+This project addresses these challenges through data analysis and an interactive visualization dashboard.
+
+3. Technologies Used
+
+* Python
+* Pandas
+* NumPy
+* Matplotlib
+* Streamlit
+* VS Code
+* MusicBrainz
+
+4. Dataset Overview
+
+The project uses the Kaggle dataset “Top Spotify Songs in 73 Countries (Daily Updated)”.
+
+The selected South Korea dataset contains:
+
+Description	Value
+Total Records	803
+Unique Songs	77
+Observation Dates	16
+Date Range	18 Oct – 2 Nov 2023
+
+5. Key Findings
+
+* 12 songs experienced chart re-entry.
+* 15 total re-entry events were identified.
+* 15.58% of unique songs experienced re-entry.
+* Average comeback retention was approximately 4.07 observed days.
+* Average comeback rank volatility was approximately 3.71 positions.
+* The average rank recovery speed was approximately -1.08 positions per day.
+* Song duration had a very weak linear relationship with momentum, with a correlation of approximately 0.024.
+
+6. Main Features
+
+The developed Streamlit dashboard provides:
+
+* Interactive date, artist, and song filters.
+* Song rank tracking over time.
+* Song re-entry timeline.
+* Comeback momentum visualization.
+* Fandom intensity leaderboard.
+* Comeback sustainability analysis.
+* First-entry versus comeback comparison.
+* Release year analysis.
+* Explicit versus clean song analysis.
+* Album type and album size analysis.
+
+7. Conclusion
+
+The project demonstrates how Python and data analytics can be used to understand music chart behaviour.
+
+It provides insights into song comeback patterns, ranking changes, chart sustainability, and content characteristics through an interactive dashboard.
+
+The developed solution can be extended with longer observation periods, verified streaming statistics, and additional audience-engagement data.
+
+8. Project Limitation
+
+The analysis covers only 16 days of South Korea Spotify chart data. The fandom intensity score is a chart-based proxy and does not represent actual fan population. Some supplementary album metadata is also unavailable or unverified.
